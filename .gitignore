@@ -1,0 +1,9 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+graphify-out/
+*.app/
+*.dmg
+*.zip
+*.dSYM/
